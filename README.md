@@ -1,6 +1,6 @@
 ### Hey there, I'm Uriel! 👋
 
-I’m a **Data & Business Intelligence Specialist** based in Lisbon, Portugal, with 10+ years of experience turning messy data into clear insights, scalable BI ecosystems, and better business decisions.
+I’m a **Lead BI & Data Analyst** based in Lisbon, Portugal, with 10+ years of experience turning messy data into clear insights, scalable BI ecosystems, and better business decisions.
 
 Lately, I’ve been diving deeper into **advanced Statistics and Product Analytics**—sharpening my skills in **Statistical Inference, Hypothesis Testing, A/B Experimentation, Regression, and Machine Learning** using Python and SQL. This GitHub is where I document that journey, experiment with real-world datasets, and build analytical projects from scratch.
 
