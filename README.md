@@ -8,7 +8,7 @@ Lately, I’ve been diving deeper into **advanced Statistics and Product Analyti
 
 #### 🛠️ What I Work With
 * **Analytics & Data Science:** Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `scikit-learn`), SQL, Statistical Inference, Hypothesis Testing & A/B Testing
-* **BI & Data Engineering:** Power BI (DAX, Semantic Modeling), Azure Data Stack, Databricks, ETL Pipelines & Data Warehousing
+* **BI & Data Engineering:** Power BI (DAX, Semantic Modeling, Power Query (M)), Azure Data Stack, Databricks, ETL Pipelines & Data Warehousing
 
 ---
 
