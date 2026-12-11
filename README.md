@@ -1,36 +1,28 @@
-# Uriel Ramos | Senior BI & Analytics Specialist
-### Transforming Complex Data into Executable Business Outcomes
+### Hey there, I'm Uriel! 👋
 
-I am a **Senior BI & Analytics Specialist** experienced in building reports and analytical solutions for small and medium-sized businesses.
+I’m a **Data & Business Intelligence Specialist** based in Lisbon, Portugal, with 10+ years of experience turning messy data into clear insights, scalable BI ecosystems, and better business decisions.
 
-As a **Microsoft Certified and Databricks Professional**, I don't just build reports; I engineer **"Intelligent Systems"** that automate critical workflows, anticipate market shifts through advanced analytics, and optimize business ROI.
-
----
-
-### 🚀 Core Expertise
-
-* **End-to-End Analytics Lifecycle:** Full development cycle—from strategic requirements gathering and functional documentation to global deployment.
-* **Data Modeling & Architecture:** Designing and building high-performance Data Models that serve as the foundation for high-performing reports as a scalable "Single Source of Truth".
-* **DAX Optimization & Power Query:** Skilled in writing complex DAX for advanced business logic and leveraging Power Query (M) for transformation and cleansing.
-* **Visualization & Storytelling:** Specialist in high-performance Power BI environments, creating intuitive reports tailored for decision-makers in **Sales, Media, Finance, Logistics, and Contact Centers**.
+Lately, I’ve been diving deeper into **advanced Statistics and Product Analytics**—sharpening my skills in **Statistical Inference, Hypothesis Testing, A/B Experimentation, Regression, and Machine Learning** using Python and SQL. This GitHub is where I document that journey, experiment with real-world datasets, and build analytical projects from scratch.
 
 ---
 
-### 🛠️ Services
-
-* **BI Performance Audits:** I conduct "BI Health Checks" reviewing your existing reports to optimize performance, improve data accuracy, and ensure a single source of truth.
-* **Automation:** Automating manual data processes, freeing your team from spreadsheet fatigue so they can focus on high-value tasks.
-* **Analytics & Executive Reporting Solutions:** A structured, closed-scope engagement that transforms business requirements into executive-ready dashboards covering discovery, data modeling, dashboard development, validation, and production deployment with clear timelines, fixed deliverables, and no surprises.
+#### 🛠️ What I Work With
+* **Analytics & Data Science:** Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `scikit-learn`), SQL, Statistical Inference, Hypothesis Testing & A/B Testing
+* **BI & Data Engineering:** Power BI (DAX, Semantic Modeling), Azure Data Stack, Databricks, ETL Pipelines & Data Warehousing
 
 ---
 
-### 📬 Let's Connect
-
-Whether you're looking to win new business with insights, automate your reporting workflows, or build a scalable cloud analytics foundation, I can help. 
-
-**[LinkedIn](https://www.linkedin.com/in/urielramoss)** | **[Email](mailto:urielramoss@gmail.com)** 
+#### 🌊 Beyond the Screen
+When I close my laptop, you’ll usually find me outdoors:
+* 🏄‍♂️ Catching waves (or attempting to!) along the Portuguese coast
+* 🛹 Cruising on a skateboard / surfskate
+* 🥾 Hiking mountain trails and spending time in nature
+* ✈️ Exploring new places, cultures, and local food around the world
 
 ---
+
+#### 🤝 Let's Connect!
+Always happy to chat about data, experimentation, analytics careers, or good surf spots. Feel free to reach out on **[LinkedIn](https://www.linkedin.com/in/urielramoss)** | **[Email](mailto:urielramoss@gmail.com)** 
 
 
 ### ⭐ Badges
